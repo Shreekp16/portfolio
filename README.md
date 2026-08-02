@@ -3,7 +3,7 @@
 Welcome to my personal portfolio website showcasing my work in **Data Science, Machine Learning, and Analytics**.
 
 🔗 Live Website: https://shreenath-pangal.netlify.app  
-📂 GitHub Repo: https://github.com/Shreekp16/your-repo-name
+📂 GitHub Repo: https://github.com/Shreekp16/portfolio
 
 ---
 
