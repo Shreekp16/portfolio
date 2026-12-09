@@ -1,82 +1,32 @@
-const roles = [
-  "Data Science",
-  "Machine Learning",
-  "Python Projects",
-  "AI Solutions"
-];
+// Lightweight, progressive enhancements for the portfolio.
+// Content remains visible even if JavaScript is disabled or fails to load.
 
-const roleText = document.getElementById("roleText");
-let roleIndex = 0;
+document.addEventListener("DOMContentLoaded", () => {
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
 
-if (roleText) {
-  setInterval(() => {
-    roleIndex = (roleIndex + 1) % roles.length;
-    roleText.style.opacity = 0;
+  if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+    return;
+  }
 
-    setTimeout(() => {
-      roleText.textContent = roles[roleIndex];
-      roleText.style.opacity = 1;
-    }, 220);
-  }, 2200);
-}
+  const animatedItems = document.querySelectorAll(".skill-box, .skill-badge");
 
+  if (!animatedItems.length) return;
 
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
 
+      entry.target.classList.add("is-visible");
+      currentObserver.unobserve(entry.target);
+    });
+  }, {
+    threshold: 0.12
+  });
 
-
-
-
-
-const skillBoxes = document.querySelectorAll(".skill-box");
-
-skillBoxes.forEach((box, index) => {
-  box.style.opacity = "0";
-  box.style.transform = "translateY(20px)";
-
-  setTimeout(() => {
-    box.style.transition = "opacity 0.5s ease, transform 0.5s ease";
-    box.style.opacity = "1";
-    box.style.transform = "translateY(0)";
-  }, 150 * index);
-});
-
-
-
-
-
-const roles = [
-  "Data Science",
-  "Machine Learning",
-  "Python Projects",
-  "AI Solutions"
-];
-
-const roleText = document.getElementById("roleText");
-let roleIndex = 0;
-
-if (roleText) {
-  setInterval(() => {
-    roleIndex = (roleIndex + 1) % roles.length;
-    roleText.style.opacity = 0;
-
-    setTimeout(() => {
-      roleText.textContent = roles[roleIndex];
-      roleText.style.opacity = 1;
-    }, 220);
-  }, 2200);
-}
-
-
-// optional: subtle animation for skill badges (pulse effect staggered)
-const badges = document.querySelectorAll(".skill-badge");
-
-badges.forEach((badge, index) => {
-  badge.style.opacity = "0";
-  badge.style.transform = "translateY(6px)";
-
-  setTimeout(() => {
-    badge.style.transition = "all 0.4s ease";
-    badge.style.opacity = "1";
-    badge.style.transform = "translateY(0)";
-  }, 200 * index);
+  animatedItems.forEach((item) => {
+    item.classList.add("can-animate");
+    observer.observe(item);
+  });
 });
