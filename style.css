@@ -1329,11 +1329,6 @@ body {
 
 
 
-
-
-
-
-
 /* footer */
 .footer-section {
   padding: 60px 0 40px;
@@ -1393,10 +1388,6 @@ body {
 
 
 
-
-
-
-
 .resume-btn {
   margin-left: 20px;
   padding: 8px 16px;
@@ -1416,11 +1407,23 @@ body {
 }
 
 
+/* Progressive skill reveal: elements remain visible if JS is unavailable. */
+.can-animate {
+  opacity: 0.01;
+  transform: translateY(12px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
 
+.can-animate.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
 
-
-
-
-
-
-
+@media (prefers-reduced-motion: reduce) {
+  .can-animate,
+  .can-animate.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
