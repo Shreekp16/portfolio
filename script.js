@@ -1,3 +1,4 @@
+// Portfolio interactions: typewriter, scroll reveal, count-up, tilt, sidebar menu, modals.
 (function(){
 var rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 var roles=["Data Science","Machine Learning","Python","SQL","Data Analytics","Problem Solving"],tw=document.getElementById("tw"),ri=0,ci=0,del=false;
