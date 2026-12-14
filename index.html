@@ -1,87 +1,760 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAEklEQVR4nGNgGAWjYBSMAggAAAQQAAFVN1rQAAAAAElFTkSuQmCC">
-<title>Shreenath Pangal | Portfolio</title>
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAEklEQVR4nGNgGAWjYBSMAggAAAQQAAFVN1rQAAAAAElFTkSuQmCC">
+  <title>Shreenath Pangal | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-py" viewBox="0 0 24 24"><path fill="#3776AB" d="M12 2C7 2 7.3 4.2 7.3 4.2v2.3h4.8v.7H5.4S2 6.8 2 12s3 5 3 5h1.8v-2.4s-.1-3 2.9-3h4.9s2.8 0 2.8-2.7V4.9S17.8 2 12 2zM9.4 3.6a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8z"/><path fill="#FFD43B" d="M12 22c5 0 4.7-2.2 4.7-2.2v-2.3h-4.8v-.7h6.7S22 17.2 22 12s-3-5-3-5h-1.8v2.4s.1 3-2.9 3H9.4s-2.8 0-2.8 2.7v4.1S6.2 22 12 22zm2.6-1.6a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></symbol><symbol id="i-sql" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3" fill="#67d4f4"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6c0 1.7-3.6 3-8 3S4 7.7 4 6z" fill="#2a7fb0"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6c0 1.7-3.6 3-8 3s-8-1.3-8-3z" fill="#1d6fa5"/></symbol><symbol id="i-pd" viewBox="0 0 24 24"><rect x="4" y="4" width="4" height="16" rx="1" fill="#E70488"/><rect x="10" y="8" width="4" height="12" rx="1" fill="#FFCA00"/><rect x="16" y="2" width="4" height="18" rx="1" fill="#fff"/></symbol><symbol id="i-np" viewBox="0 0 24 24"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9z" fill="#4DABCF"/><path d="M12 11l8-4.5M12 11v9M12 11L4 6.5" stroke="#fff" stroke-width="1.5" fill="none" opacity=".85"/></symbol><symbol id="i-mp" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#11557c"/><path d="M12 3a9 9 0 0 1 9 9h-9z" fill="#ff7f0e"/><path d="M12 12L5.6 18.4A9 9 0 0 1 3 12h9z" fill="#2ca02c"/><path d="M12 12L5.6 5.6A9 9 0 0 1 12 3z" fill="#d62728"/></symbol><symbol id="i-sb" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#4c72b0"/><path d="M5.5 15q3-9 6.5-4t6.500-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></symbol><symbol id="i-pbi" viewBox="0 0 24 24"><rect x="4" y="12" width="4" height="9" rx="1" fill="#F2C811"/><rect x="10" y="7" width="4" height="14" rx="1" fill="#F2C811" opacity=".85"/><rect x="16" y="2" width="4" height="19" rx="1" fill="#E8A500"/></symbol><symbol id="i-sk" viewBox="0 0 24 24"><circle cx="9" cy="10" r="7" fill="#F7931E"/><circle cx="15" cy="14" r="7" fill="#3499CD" opacity=".92"/></symbol><symbol id="i-git" viewBox="0 0 24 24"><path d="M12 1.5l10.5 10.5L12 22.5 1.5 12z" fill="#F05033"/><path d="M9 9v6M9 10.5L15 12" stroke="#fff" stroke-width="1.3" fill="none"/><circle cx="9" cy="9" r="1.7" fill="#fff"/><circle cx="9" cy="15" r="1.7" fill="#fff"/><circle cx="15" cy="12" r="1.7" fill="#fff"/></symbol><symbol id="i-gh" viewBox="0 0 24 24"><path fill="#fff" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="i-nl" viewBox="0 0 24 24"><path d="M12 2l10 10-10 10L2 12z" fill="#00C7B7"/><path d="M8 15V9l8 6V9" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-vs" viewBox="0 0 24 24"><path fill="#2B9BE6" d="M17.5 2L22 4.2v15.6L17.5 22 8 13.2 4 16.3 2 15V9l2-1.3L8 10.8z"/><path fill="#0b3a5c" d="M17.5 7L11 12l6.5 5z"/></symbol><symbol id="i-st" viewBox="0 0 24 24"><path d="M12 3l10 5-10 5L2 8z" fill="#FF4B4B"/><path d="M2 12l10 5 10-5v3l-10 5-10-5z" fill="#ff8a8a"/></symbol><symbol id="i-ds" viewBox="0 0 24 24"><g fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M11 7.3L7 15.8M13 7.3l4 8.5"/></g></symbol><symbol id="i-ps" viewBox="0 0 24 24"><path fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.3 1 2.1h5c0-.8.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol><symbol id="i-sup" viewBox="0 0 24 24"><g fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></g><circle cx="12" cy="12" r="1.6" fill="#4cc9f0"/></symbol><symbol id="i-uns" viewBox="0 0 24 24"><g fill="#4cc9f0"><circle cx="6" cy="7" r="2"/><circle cx="9" cy="10" r="2"/><circle cx="5" cy="11" r="1.6"/></g><g fill="#fff"><circle cx="17" cy="7" r="2"/><circle cx="19" cy="11" r="1.7"/><circle cx="15" cy="10" r="1.6"/></g><g fill="#F7931E"><circle cx="11" cy="17" r="2"/><circle cx="14" cy="19" r="1.8"/><circle cx="8" cy="19" r="1.6"/></g></symbol><symbol id="i-fe" viewBox="0 0 24 24"><g fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M4 12h16"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></g></symbol><symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z" fill="#8ab4f8"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" fill="#c4b5fd"/></symbol><symbol id="i-ph" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" stroke="#22c55e" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-ml" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5" fill="#EA4335"/><path d="M3 6.5l9 7 9-7" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-li" viewBox="0 0 24 24"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol><symbol id="i-lc" viewBox="0 0 24 24"><path fill="#FFA116" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></symbol></svg>
-<div id="bar"></div>
-<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 
-<nav id="nav"><div class="w nav">
-  <a class="brand" href="#about">Shreenath Pangal<i>.</i></a>
-  <button class="mb" id="mb" aria-label="Menu">☰</button>
-  <div id="ov"></div>
-  <div class="links">
-    <button class="cl" id="cl" aria-label="Close menu">✕</button>
-    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
-    <a class="btn" href="#" data-open="resumeModal">View Resume</a>
-  </div>
-</div></nav>
+  <!-- ===================== SVG ICON SPRITE ===================== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-py" viewBox="0 0 24 24">
+      <path fill="#3776AB" d="M12 2C7 2 7.3 4.2 7.3 4.2v2.3h4.8v.7H5.4S2 6.8 2 12s3 5 3 5h1.8v-2.4s-.1-3 2.9-3h4.9s2.8 0 2.8-2.7V4.9S17.8 2 12 2zM9.4 3.6a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8z"/>
+      <path fill="#FFD43B" d="M12 22c5 0 4.7-2.2 4.7-2.2v-2.3h-4.8v-.7h6.7S22 17.2 22 12s-3-5-3-5h-1.8v2.4s.1 3-2.9 3H9.4s-2.8 0-2.8 2.7v4.1S6.2 22 12 22zm2.6-1.6a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/>
+    </symbol>
+    <symbol id="i-sql" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="6" rx="8" ry="3" fill="#67d4f4"/>
+      <path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6c0 1.7-3.6 3-8 3S4 7.7 4 6z" fill="#2a7fb0"/>
+      <path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6c0 1.7-3.6 3-8 3s-8-1.3-8-3z" fill="#1d6fa5"/>
+    </symbol>
+    <symbol id="i-pd" viewBox="0 0 24 24">
+      <rect x="4" y="4" width="4" height="16" rx="1" fill="#E70488"/>
+      <rect x="10" y="8" width="4" height="12" rx="1" fill="#FFCA00"/>
+      <rect x="16" y="2" width="4" height="18" rx="1" fill="#fff"/>
+    </symbol>
+    <symbol id="i-np" viewBox="0 0 24 24">
+      <path d="M12 2l8 4.5v9L12 20l-8-4.5v-9z" fill="#4DABCF"/>
+      <path d="M12 11l8-4.5M12 11v9M12 11L4 6.5" stroke="#fff" stroke-width="1.5" fill="none" opacity=".85"/>
+    </symbol>
+    <symbol id="i-mp" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="#11557c"/>
+      <path d="M12 3a9 9 0 0 1 9 9h-9z" fill="#ff7f0e"/>
+      <path d="M12 12L5.6 18.4A9 9 0 0 1 3 12h9z" fill="#2ca02c"/>
+      <path d="M12 12L5.6 5.6A9 9 0 0 1 12 3z" fill="#d62728"/>
+    </symbol>
+    <symbol id="i-sb" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="#4c72b0"/>
+      <path d="M5.5 15q3-9 6.5-4t6.500-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-pbi" viewBox="0 0 24 24">
+      <rect x="4" y="12" width="4" height="9" rx="1" fill="#F2C811"/>
+      <rect x="10" y="7" width="4" height="14" rx="1" fill="#F2C811" opacity=".85"/>
+      <rect x="16" y="2" width="4" height="19" rx="1" fill="#E8A500"/>
+    </symbol>
+    <symbol id="i-sk" viewBox="0 0 24 24">
+      <circle cx="9" cy="10" r="7" fill="#F7931E"/>
+      <circle cx="15" cy="14" r="7" fill="#3499CD" opacity=".92"/>
+    </symbol>
+    <symbol id="i-git" viewBox="0 0 24 24">
+      <path d="M12 1.5l10.5 10.5L12 22.5 1.5 12z" fill="#F05033"/>
+      <path d="M9 9v6M9 10.5L15 12" stroke="#fff" stroke-width="1.3" fill="none"/>
+      <circle cx="9" cy="9" r="1.7" fill="#fff"/>
+      <circle cx="9" cy="15" r="1.7" fill="#fff"/>
+      <circle cx="15" cy="12" r="1.7" fill="#fff"/>
+    </symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24">
+      <path fill="#fff" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+    </symbol>
+    <symbol id="i-nl" viewBox="0 0 24 24">
+      <path d="M12 2l10 10-10 10L2 12z" fill="#00C7B7"/>
+      <path d="M8 15V9l8 6V9" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-vs" viewBox="0 0 24 24">
+      <path fill="#2B9BE6" d="M17.5 2L22 4.2v15.6L17.5 22 8 13.2 4 16.3 2 15V9l2-1.3L8 10.8z"/>
+      <path fill="#0b3a5c" d="M17.5 7L11 12l6.5 5z"/>
+    </symbol>
+    <symbol id="i-st" viewBox="0 0 24 24">
+      <path d="M12 3l10 5-10 5L2 8z" fill="#FF4B4B"/>
+      <path d="M2 12l10 5 10-5v3l-10 5-10-5z" fill="#ff8a8a"/>
+    </symbol>
+    <symbol id="i-ds" viewBox="0 0 24 24">
+      <g fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="5" r="2.5"/>
+        <circle cx="6" cy="18" r="2.5"/>
+        <circle cx="18" cy="18" r="2.5"/>
+        <path d="M11 7.3L7 15.8M13 7.3l4 8.5"/>
+      </g>
+    </symbol>
+    <symbol id="i-ps" viewBox="0 0 24 24">
+      <path fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.3 1 2.1h5c0-.8.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>
+    </symbol>
+    <symbol id="i-sup" viewBox="0 0 24 24">
+      <g fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/>
+        <circle cx="12" cy="12" r="4.5"/>
+      </g>
+      <circle cx="12" cy="12" r="1.6" fill="#4cc9f0"/>
+    </symbol>
+    <symbol id="i-uns" viewBox="0 0 24 24">
+      <g fill="#4cc9f0">
+        <circle cx="6" cy="7" r="2"/>
+        <circle cx="9" cy="10" r="2"/>
+        <circle cx="5" cy="11" r="1.6"/>
+      </g>
+      <g fill="#fff">
+        <circle cx="17" cy="7" r="2"/>
+        <circle cx="19" cy="11" r="1.7"/>
+        <circle cx="15" cy="10" r="1.6"/>
+      </g>
+      <g fill="#F7931E">
+        <circle cx="11" cy="17" r="2"/>
+        <circle cx="14" cy="19" r="1.8"/>
+        <circle cx="8" cy="19" r="1.6"/>
+      </g>
+    </symbol>
+    <symbol id="i-fe" viewBox="0 0 24 24">
+      <g fill="none" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 7h10M18 7h2M4 17h2M10 17h10M4 12h16"/>
+        <circle cx="16" cy="7" r="2"/>
+        <circle cx="8" cy="17" r="2"/>
+      </g>
+    </symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24">
+      <path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z" fill="#8ab4f8"/>
+      <path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" fill="#c4b5fd"/>
+    </symbol>
+    <symbol id="i-ph" viewBox="0 0 24 24">
+      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" stroke="#22c55e" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-ml" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="2.5" fill="#EA4335"/>
+      <path d="M3 6.5l9 7 9-7" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-li" viewBox="0 0 24 24">
+      <path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+    </symbol>
+    <symbol id="i-lc" viewBox="0 0 24 24">
+      <path fill="#FFA116" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+    </symbol>
+  </svg>
 
-<section class="hero" id="about"><div class="w grid">
-  <div>
-    <span class="tag"><i class="dot"></i>Open to internships and entry-level roles</span>
-    <h1>Data-driven thinking, <span class="g">real-world execution.</span></h1>
-    <div class="type">Focused on <span class="g" id="tw"></span><span class="cur"></span></div>
-    <p class="lead">I’m a B.Tech (CSE) graduate from Shreeyash College of Engineering and an aspiring data scientist. I use Python, SQL and machine learning to analyze data, uncover insights and build practical solutions.</p>
-    <div class="cta" style="margin-top:28px">
-      <a class="btn" href="#projects">Projects</a>
-      <a class="btn ghost" href="#contact">Contact</a><a class="btn ghost" href="#" data-open="resumeModal">Download Resume</a>
+  <!-- ===================== BACKGROUND ===================== -->
+  <div id="bar"></div>
+  <div class="orb o1"></div>
+  <div class="orb o2"></div>
+  <div class="orb o3"></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="nav">
+    <div class="w nav">
+      <a class="brand" href="#about">Shreenath Pangal<i>.</i></a>
+      <button class="mb" id="mb" aria-label="Menu">☰</button>
+      <div id="ov"></div>
+      <div class="links">
+        <button class="cl" id="cl" aria-label="Close menu">✕</button>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#" data-open="resumeModal">View Resume</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / ABOUT ===================== -->
+  <section class="hero" id="about">
+    <div class="w grid">
+      <div>
+        <span class="tag"><i class="dot"></i>Open to internships and entry-level roles</span>
+        <h1>Data-driven thinking, <span class="g">real-world execution.</span></h1>
+        <div class="type">Focused on <span class="g" id="tw"></span><span class="cur"></span></div>
+        <p class="lead">I’m a B.Tech (CSE) graduate from Shreeyash College of Engineering and an aspiring data scientist. I use Python, SQL and machine learning to analyze data, uncover insights and build practical solutions.</p>
+        <div class="cta" style="margin-top:28px">
+          <a class="btn" href="#projects">Projects</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+          <a class="btn ghost" href="#" data-open="resumeModal">Download Resume</a>
+        </div>
+      </div>
+
+      <div class="glass panel tilt rv">
+        <div class="who">
+          <div class="ava" id="ava" title="Tap to enlarge">SP<img src="images/11.jpg" alt="Shreenath Pangal" onerror="this.remove()"></div>
+          <div>
+            <b>Profile snapshot</b><br>
+            <small>Aspiring Data Scientist<br>Tap photo to enlarge</small>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-n="12">0</b><span>Projects built</span></div>
+          <div class="stat"><b data-n="6">0</b><span>Technologies</span></div>
+          <div class="stat"><b data-n="2">0</b><span>Internships</span></div>
+        </div>
+        <div class="info">
+          <div><small>Focus</small>Data Science, Data Analytics &amp; ML</div>
+          <div><small>Stack</small>Python • Stats • SQL • PowerBi • ML/AI • GEN Ai &amp; Agentic Ai</div>
+          <div><small>Approach</small>Learn → Build → Improve</div>
+        </div>
+        <p class="note">I enjoy solving real-world problems and turning ideas into working solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills">
+    <div class="w">
+      <div class="head rv">
+        <h2>Technical skills</h2>
+        <p>The tools I use for programming, data analysis and machine learning.</p>
+      </div>
+
+      <div class="cards">
+
+        <!-- Core development -->
+        <div class="glass card ic tilt rv" tabindex="0">
+          <div class="art a1">
+            <svg class="bg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <g id="cd" font-family="monospace" font-size="13">
+                  <text x="12" y="24" fill="#9fe6ff">import</text>
+                  <text x="62" y="24" fill="#fff">pandas as pd</text>
+                  <text x="12" y="54" fill="#9fe6ff">def</text>
+                  <text x="42" y="54" fill="#fff">train(df):</text>
+                  <text x="28" y="84" fill="#fff">model.fit(X, y)</text>
+                  <text x="12" y="114" fill="#9fe6ff">SELECT</text>
+                  <text x="62" y="114" fill="#fff">* FROM data</text>
+                  <text x="12" y="144" fill="#9fe6ff">for</text>
+                  <text x="38" y="144" fill="#fff">i in range(n):</text>
+                  <text x="28" y="174" fill="#fff">print(i)</text>
+                  <text x="12" y="204" fill="#9fe6ff">{ }</text>
+                  <text x="42" y="204" fill="#fff">&lt;/&gt; 01101</text>
+                  <text x="12" y="234" fill="#9fe6ff">return</text>
+                  <text x="62" y="234" fill="#fff">score</text>
+                  <text x="12" y="264" fill="#fff">// shipped ✔</text>
+                </g>
+              </defs>
+              <g class="sc">
+                <use href="#cd"/>
+                <use href="#cd" y="280"/>
+              </g>
+            </svg>
+            <span>💻</span>
+          </div>
+          <h3>Core development</h3>
+          <div class="chips">
+            <span><svg class="lg" aria-hidden="true"><use href="#i-py"/></svg>Python</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-sql"/></svg>SQL</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-ds"/></svg>Data Structures</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-ps"/></svg>Problem Solving</span>
+          </div>
+        </div>
+
+        <!-- Working with data -->
+        <div class="glass card ic tilt rv" tabindex="0">
+          <div class="art a2">
+            <svg class="bg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path d="M10 60H190M10 120H190M10 180H190M10 240H190" stroke="#fff" stroke-opacity=".3"/>
+              <g fill="#fff">
+                <rect class="bar" x="20" y="170" width="22" height="90" style="animation-delay:0s"/>
+                <rect class="bar" x="55" y="130" width="22" height="130" style="animation-delay:0.3s"/>
+                <rect class="bar" x="90" y="150" width="22" height="110" style="animation-delay:0.6s"/>
+                <rect class="bar" x="125" y="90" width="22" height="170" style="animation-delay:0.9s"/>
+                <rect class="bar" x="160" y="60" width="22" height="200" style="animation-delay:1.2s"/>
+              </g>
+              <path class="ln" pathLength="1" d="M31 150L66 100L101 125L136 60L171 30" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+              <g fill="#fff">
+                <circle class="nd" cx="66" cy="100" r="5"/>
+                <circle class="nd" cx="136" cy="60" r="5" style="animation-delay:.8s"/>
+                <circle class="nd" cx="171" cy="30" r="5" style="animation-delay:1.6s"/>
+              </g>
+            </svg>
+            <span>📊</span>
+          </div>
+          <h3>Working with data</h3>
+          <div class="chips">
+            <span><svg class="lg" aria-hidden="true"><use href="#i-pd"/></svg>Pandas</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-np"/></svg>NumPy</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-mp"/></svg>Matplotlib</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-sb"/></svg>Seaborn</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-pbi"/></svg>Power BI</span>
+          </div>
+        </div>
+
+        <!-- Machine learning -->
+        <div class="glass card ic tilt rv" tabindex="0">
+          <div class="art a3">
+            <svg class="bg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path d="M30 60L100 40M30 60L100 110M30 60L100 180M30 60L100 250M30 130L100 40M30 130L100 110M30 130L100 180M30 130L100 250M30 200L100 40M30 200L100 110M30 200L100 180M30 200L100 250M100 40L170 90M100 40L170 170M100 110L170 90M100 110L170 170M100 180L170 90M100 180L170 170M100 250L170 90M100 250L170 170" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" fill="none"/>
+              <g fill="#fff">
+                <circle class="nd" cx="30" cy="60" r="7" style="animation-delay:0.0s"/>
+                <circle class="nd" cx="30" cy="130" r="7" style="animation-delay:0.25s"/>
+                <circle class="nd" cx="30" cy="200" r="7" style="animation-delay:0.5s"/>
+                <circle class="nd" cx="100" cy="40" r="7" style="animation-delay:0.75s"/>
+                <circle class="nd" cx="100" cy="110" r="7" style="animation-delay:1.0s"/>
+                <circle class="nd" cx="100" cy="180" r="7" style="animation-delay:1.25s"/>
+                <circle class="nd" cx="100" cy="250" r="7" style="animation-delay:1.5s"/>
+                <circle class="nd" cx="170" cy="90" r="7" style="animation-delay:1.75s"/>
+                <circle class="nd" cx="170" cy="170" r="7" style="animation-delay:2.0s"/>
+              </g>
+              <circle r="3.5" fill="#fff">
+                <animateMotion dur="2.2s" repeatCount="indefinite" path="M30 60L100 110L170 90"/>
+              </circle>
+              <circle r="3.5" fill="#fff">
+                <animateMotion dur="2.8s" repeatCount="indefinite" path="M30 200L100 40L170 170"/>
+              </circle>
+              <circle r="3.5" fill="#fff">
+                <animateMotion dur="3.4s" repeatCount="indefinite" path="M30 130L100 250L170 90"/>
+              </circle>
+            </svg>
+            <span>🤖</span>
+          </div>
+          <h3>Machine learning</h3>
+          <div class="chips">
+            <span><svg class="lg" aria-hidden="true"><use href="#i-sk"/></svg>Scikit-learn</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-sup"/></svg>Supervised</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-uns"/></svg>Unsupervised</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-fe"/></svg>Feature Engineering</span>
+          </div>
+        </div>
+
+        <!-- Workflow -->
+        <div class="glass card ic tilt rv" tabindex="0">
+          <div class="art a4">
+            <svg class="bg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <g fill="none" stroke="#fff" stroke-width="3">
+                <path d="M60 20V285"/>
+                <path d="M60 90C100 90 100 120 140 130V200C100 210 100 230 60 240"/>
+                <path d="M140 150H190" stroke-dasharray="5 5" stroke-width="2"/>
+              </g>
+              <g fill="#fff">
+                <circle class="cm" cx="60" cy="40" r="8" style="animation-delay:0.0s"/>
+                <circle class="cm" cx="60" cy="90" r="8" style="animation-delay:0.4s"/>
+                <circle class="cm" cx="60" cy="150" r="8" style="animation-delay:0.8s"/>
+                <circle class="cm" cx="60" cy="240" r="8" style="animation-delay:1.2000000000000002s"/>
+                <circle class="cm" cx="60" cy="272" r="8" style="animation-delay:1.6s"/>
+                <circle class="cm" cx="140" cy="130" r="8" style="animation-delay:2.0s"/>
+                <circle class="cm" cx="140" cy="170" r="8" style="animation-delay:2.4000000000000004s"/>
+                <circle class="cm" cx="140" cy="200" r="8" style="animation-delay:2.8000000000000003s"/>
+              </g>
+              <circle r="5" fill="#fff">
+                <animateMotion dur="4s" repeatCount="indefinite" path="M60 20V285"/>
+              </circle>
+              <circle r="5" fill="#fff">
+                <animateMotion dur="3s" repeatCount="indefinite" path="M60 90C100 90 100 120 140 130V200C100 210 100 230 60 240"/>
+              </circle>
+            </svg>
+            <span>🚀</span>
+          </div>
+          <h3>Workflow</h3>
+          <div class="chips">
+            <span><svg class="lg" aria-hidden="true"><use href="#i-git"/></svg>Git</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-nl"/></svg>Netlify</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-vs"/></svg>VS Code</span>
+          </div>
+        </div>
+
+      </div>
+      <p class="hint">Swipe • tap a card to see skills →</p>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects">
+    <div class="w">
+      <div class="head rv">
+        <span class="lab">Projects</span>
+        <h2>Selected Work</h2>
+        <p>A few projects that reflect my practical learning in data science, machine learning, and problem-solving.</p>
+      </div>
+
+      <!-- Project 01 · Diet Recommendation System -->
+      <div class="proj rv">
+        <div>
+          <span class="num">01</span>
+          <span class="cat"><i class="dot"></i>Machine Learning</span>
+          <h3>Diet Recommendation System</h3>
+          <p>Developed an ML-powered personalized diet recommendation system that analyzes user information and generates suitable diet recommendations through an interactive application.</p>
+          <div class="feat">
+            <div><b>📊</b>Analyzed user &amp; nutrition data</div>
+            <div><b>🧠</b>Built ML recommendation model</div>
+            <div><b>🖥️</b>Interactive Streamlit app</div>
+          </div>
+          <div class="chips" style="margin-bottom:22px">
+            <span><svg class="lg" aria-hidden="true"><use href="#i-py"/></svg>Python</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-pd"/></svg>Pandas</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-np"/></svg>NumPy</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-sk"/></svg>Scikit-learn</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-st"/></svg>Streamlit</span>
+          </div>
+          <div class="cta">
+            <a class="btn" href="https://diet-recommendation-system-qvrbhfmbtkcv9jklcxwfku.streamlit.app" target="_blank" rel="noopener noreferrer">View Project</a>
+            <a class="btn ghost" href="https://github.com/Shreekp16/Diet-Recommendation-System" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="vis">
+          <div class="pvw">
+            <span class="live">● Live demo</span>
+            <div class="win tilt">
+              <div class="wb"><i></i><i></i><i></i><span>diet-recommender.streamlit.app</span></div>
+              <div class="shot">
+                <svg viewBox="0 0 320 210" aria-hidden="true">
+                  <text x="16" y="26" fill="#9fb3c8" font-size="11">Your daily plan</text>
+                  <text x="16" y="50" fill="#fff" font-size="20" font-weight="700">2,150 kcal</text>
+                  <rect x="196" y="12" width="108" height="22" rx="11" fill="rgba(34,197,94,.18)" stroke="#22c55e" stroke-opacity=".6"/>
+                  <text x="250" y="27" fill="#22c55e" font-size="10" font-weight="600" text-anchor="middle">High protein</text>
+                  <g transform="translate(78 140) rotate(-90)">
+                    <circle r="40" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="13"/>
+                    <circle class="seg" r="40" fill="none" stroke="#4cc9f0" stroke-width="13" pathLength="100" stroke-dasharray="40 60"/>
+                    <circle class="seg" r="40" fill="none" stroke="#22c55e" stroke-width="13" pathLength="100" stroke-dasharray="33 67" stroke-dashoffset="-40" style="animation-delay:.25s"/>
+                    <circle class="seg" r="40" fill="none" stroke="#F7931E" stroke-width="13" pathLength="100" stroke-dasharray="25 75" stroke-dashoffset="-73" style="animation-delay:.5s"/>
+                  </g>
+                  <text x="78" y="144" fill="#fff" font-size="11" font-weight="600" text-anchor="middle">Macros</text>
+                  <g font-size="10" fill="#9fb3c8">
+                    <text x="160" y="92">Protein 40%</text>
+                    <text x="160" y="132">Carbs 33%</text>
+                    <text x="160" y="172">Fat 25%</text>
+                  </g>
+                  <g>
+                    <rect x="160" y="98" width="144" height="8" rx="4" fill="rgba(255,255,255,.08)"/>
+                    <rect class="b2" x="160" y="98" width="144" height="8" rx="4" fill="#4cc9f0" style="--w:.8"/>
+                    <rect x="160" y="138" width="144" height="8" rx="4" fill="rgba(255,255,255,.08)"/>
+                    <rect class="b2" x="160" y="138" width="144" height="8" rx="4" fill="#22c55e" style="--w:.66;animation-delay:.2s"/>
+                    <rect x="160" y="178" width="144" height="8" rx="4" fill="rgba(255,255,255,.08)"/>
+                    <rect class="b2" x="160" y="178" width="144" height="8" rx="4" fill="#F7931E" style="--w:.5;animation-delay:.4s"/>
+                  </g>
+                </svg>
+                <img src="images/diet-recommendation-system.png" alt="Diet Recommendation System Project" loading="lazy" onerror="this.parentNode.classList.add('nf');this.remove()">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 02 · Ask2SQL -->
+      <div class="proj rev rv">
+        <div>
+          <span class="num">02</span>
+          <span class="cat"><i class="dot"></i>AI · Full Stack</span>
+          <h3>Ask2SQL – Student Performance Analytics</h3>
+          <p>AI-powered natural-language-to-SQL app. Ask questions in plain English, get validated SQL, and see an auto-generated dashboard of KPIs, charts and tables.</p>
+          <div class="feat">
+            <div><b>🗣️</b>Ask in plain English</div>
+            <div><b>🛡️</b>Validated, read-only SQL</div>
+            <div><b>📊</b>Auto-built dashboards</div>
+          </div>
+          <div class="chips" style="margin-bottom:22px">
+            <span><svg class="lg" aria-hidden="true"><use href="#i-py"/></svg>Python</span>
+            <span>FastAPI</span>
+            <span>React</span>
+            <span>SQLGlot</span>
+            <span>Groq LLM</span>
+          </div>
+          <div class="cta">
+            <a class="btn" href="https://ask2sql-edu-frontend.onrender.com" target="_blank" rel="noopener noreferrer">View Project</a>
+            <a class="btn ghost" href="https://github.com/Shreekp16/Ask2SQL-Edu" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="vis">
+          <div class="pvw">
+            <span class="live">◆ Live</span>
+            <div class="win tilt">
+              <div class="wb"><i></i><i></i><i></i><span>ask2sql · dashboard</span></div>
+              <div class="shot">
+                <svg viewBox="0 0 320 210" aria-hidden="true">
+                  <rect x="16" y="14" width="288" height="26" rx="13" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.14)"/>
+                  <text x="30" y="31" fill="#9fb3c8" font-size="10">Show top 10 students by marks…</text>
+                  <rect x="16" y="50" width="288" height="26" rx="6" fill="rgba(76,201,240,.08)" stroke="rgba(76,201,240,.35)"/>
+                  <text x="26" y="67" fill="#4cc9f0" font-size="9" font-family="monospace">SELECT student_name, AVG(marks) … LIMIT 10</text>
+                  <rect x="16" y="86" width="88" height="40" rx="8" fill="rgba(255,255,255,.05)"/>
+                  <text x="26" y="102" fill="#9fb3c8" font-size="8">Average</text>
+                  <text x="26" y="119" fill="#fff" font-size="15" font-weight="700">85.1</text>
+                  <rect x="116" y="86" width="88" height="40" rx="8" fill="rgba(255,255,255,.05)"/>
+                  <text x="126" y="102" fill="#9fb3c8" font-size="8">Highest</text>
+                  <text x="126" y="119" fill="#22c55e" font-size="15" font-weight="700">91.3</text>
+                  <rect x="216" y="86" width="88" height="40" rx="8" fill="rgba(255,255,255,.05)"/>
+                  <text x="226" y="102" fill="#9fb3c8" font-size="8">Rows</text>
+                  <text x="226" y="119" fill="#fff" font-size="15" font-weight="700">10</text>
+                  <g class="cn" style="animation-delay:0s">
+                    <rect x="34" y="160" width="26" height="40" rx="3" fill="#4cc9f0"/>
+                  </g>
+                  <g class="cn" style="animation-delay:.12s">
+                    <rect x="82" y="150" width="26" height="50" rx="3" fill="#4cc9f0"/>
+                  </g>
+                  <g class="cn" style="animation-delay:.24s">
+                    <rect x="130" y="142" width="26" height="58" rx="3" fill="#22c55e"/>
+                  </g>
+                  <g class="cn" style="animation-delay:.36s">
+                    <rect x="178" y="152" width="26" height="48" rx="3" fill="#4cc9f0"/>
+                  </g>
+                  <g class="cn" style="animation-delay:.48s">
+                    <rect x="226" y="146" width="26" height="54" rx="3" fill="#4cc9f0"/>
+                  </g>
+                  <path class="ln" pathLength="1" d="M47 156L95 146L143 138L191 148L239 142" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle class="nd" cx="239" cy="142" r="4" fill="#fff"/>
+                </svg>
+                <img src="images/AI-Data-Analyst.png" alt="AI Data Analyst Project Dashboard" loading="lazy" onerror="this.parentNode.classList.add('nf');this.remove()">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 03 · AI Data Analyst -->
+      <div class="proj rv">
+        <div>
+          <span class="num">03</span>
+          <span class="cat"><i class="dot"></i>AI &amp; Data Analytics</span>
+          <h3>AI Data Analyst</h3>
+          <p>Developed an AI-powered data analysis application that allows users to upload datasets, explore data, generate meaningful insights, and perform predictions through an interactive interface.</p>
+          <div class="feat">
+            <div><b>💡</b>AI-powered insights</div>
+            <div><b>🎯</b>Predictions for decisions</div>
+            <div><b>📥</b>Downloadable reports</div>
+          </div>
+          <div class="chips" style="margin-bottom:22px">
+            <span><svg class="lg" aria-hidden="true"><use href="#i-py"/></svg>Python</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-pd"/></svg>Pandas</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-np"/></svg>NumPy</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-sk"/></svg>Scikit-learn</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-st"/></svg>Streamlit</span>
+            <span><svg class="lg" aria-hidden="true"><use href="#i-ai"/></svg>Gemini AI</span>
+          </div>
+          <div class="cta">
+            <a class="btn" href="https://ai-data-analyst-shreekp.streamlit.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a class="btn ghost" href="https://github.com/Shreekp16/AI-Data-Analyst" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="vis">
+          <div class="pvw">
+            <span class="live">✦ AI Powered</span>
+            <div class="win tilt">
+              <div class="wb"><i></i><i></i><i></i><span>ai-data-analyst-shreekp.streamlit.app</span></div>
+              <div class="shot">
+                <svg viewBox="0 0 320 210" aria-hidden="true">
+                  <text x="16" y="26" fill="#9fb3c8" font-size="11">AI Powered Analytics</text>
+                  <text x="16" y="50" fill="#fff" font-size="20" font-weight="700">Upload → Insights</text>
+                  <path class="ln" pathLength="1" d="M46 122H274" stroke="#4cc9f0" stroke-width="2" stroke-dasharray="1" fill="none"/>
+                  <rect x="16" y="92" width="60" height="60" rx="16" fill="rgba(76,201,240,.12)" stroke="rgba(76,201,240,.4)"/>
+                  <text x="46" y="130" font-size="24" text-anchor="middle">📁</text>
+                  <text x="46" y="174" fill="#9fb3c8" font-size="10" text-anchor="middle">Upload</text>
+                  <rect x="92" y="92" width="60" height="60" rx="16" fill="rgba(76,201,240,.12)" stroke="rgba(76,201,240,.4)"/>
+                  <text x="122" y="130" font-size="24" text-anchor="middle">🔍</text>
+                  <text x="122" y="174" fill="#9fb3c8" font-size="10" text-anchor="middle">Explore</text>
+                  <rect x="168" y="92" width="60" height="60" rx="16" fill="rgba(76,201,240,.12)" stroke="rgba(76,201,240,.4)"/>
+                  <text x="198" y="130" font-size="24" text-anchor="middle">🔮</text>
+                  <text x="198" y="174" fill="#9fb3c8" font-size="10" text-anchor="middle">Predict</text>
+                  <rect x="244" y="92" width="60" height="60" rx="16" fill="rgba(76,201,240,.12)" stroke="rgba(76,201,240,.4)"/>
+                  <text x="274" y="130" font-size="24" text-anchor="middle">📄</text>
+                  <text x="274" y="174" fill="#9fb3c8" font-size="10" text-anchor="middle">Report</text>
+                </svg>
+                <img src="images/AI-Data-Analyst.png" alt="AI Data Analyst Project Dashboard" loading="lazy" onerror="this.parentNode.classList.add('nf');this.remove()">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATIONS ===================== -->
+  <section id="certifications">
+    <div class="w">
+      <div class="head rv">
+        <span class="lab">Certifications</span>
+        <h2>Learning &amp; Credentials</h2>
+        <p>Certifications and internships reflecting my practical learning.</p>
+      </div>
+      <div class="certs">
+
+        <div class="glass ct rv">
+          <div class="ct-l">
+            <div class="ct-i">💼</div>
+            <div>
+              <div class="ct-n">Web Developer Internship <span style="color:var(--a)">•</span> on-site</div>
+              <div class="ct-o">Innoway Technology</div>
+            </div>
+          </div>
+          <div class="ct-r">
+            <span class="ct-y">2025</span>
+            <a class="btn ghost" href="#" data-open="cert1Modal">Verify</a>
+          </div>
+        </div>
+
+        <div class="glass ct rv">
+          <div class="ct-l">
+            <div class="ct-i">📊</div>
+            <div>
+              <div class="ct-n">Data Analytics Internship</div>
+              <div class="ct-o">Deloitte</div>
+            </div>
+          </div>
+          <div class="ct-r">
+            <span class="ct-y">2025</span>
+            <a class="btn ghost" href="#" data-open="cert2Modal">Verify</a>
+          </div>
+        </div>
+
+        <div class="glass ct rv">
+          <div class="ct-l">
+            <div class="ct-i">🎓</div>
+            <div>
+              <div class="ct-n">Full Stack Data Science With AI&amp;ML</div>
+              <div class="ct-o">NareshIT</div>
+            </div>
+          </div>
+          <div class="ct-r">
+            <span class="ct-y">2026</span>
+            <a class="btn ghost" href="#" data-open="cert3Modal">Verify</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <div class="w">
+      <div class="cw">
+
+        <div class="rv">
+          <span class="lab">Contact</span>
+          <h2 class="ch">Let’s Build Something Meaningful</h2>
+          <p class="cp">I’m open to opportunities, collaborations, and conversations around data science, machine learning, and practical problem-solving. Feel free to connect with me.</p>
+          <div class="cinfo">
+            <a href="tel:+919970328355">
+              <svg><use href="#i-ph"/></svg>
+              <span><strong>Phone:</strong> +91 99703 28355</span>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shreenathkp16@gmail.com" target="_blank" rel="noopener noreferrer">
+              <svg><use href="#i-ml"/></svg>
+              <span><strong>Email:</strong> shreenathkp16@gmail.com</span>
+            </a>
+            <a href="https://github.com/Shreekp16" target="_blank" rel="noopener noreferrer">
+              <svg><use href="#i-gh"/></svg>
+              <span><strong>GitHub:</strong> github.com/Shreekp16</span>
+            </a>
+            <a href="https://leetcode.com/u/shreenath_Pangal/" target="_blank" rel="noopener noreferrer">
+              <svg><use href="#i-lc"/></svg>
+              <span><strong>LeetCode:</strong> leetcode.com/shreenath_Pangal</span>
+            </a>
+            <a href="https://www.linkedin.com/in/shreenath-pangal-82b4103a8/" target="_blank" rel="noopener noreferrer">
+              <svg><use href="#i-li"/></svg>
+              <span><strong>LinkedIn:</strong> linkedin.com/in/shreenath-pangal</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="glass cpanel rv">
+          <div class="status"><i class="dot"></i>Available for opportunities</div>
+          <h3>Quick Reach</h3>
+          <p class="cp" style="margin:10px 0 24px">The best way to reach me is by email or LinkedIn. I’m interested in internships, entry-level roles, and project collaborations.</p>
+          <div class="cta">
+            <a class="btn glow" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shreenathkp16@gmail.com" target="_blank" rel="noopener noreferrer">Send Email</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/shreenath-pangal-82b4103a8/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+          </div>
+          <p class="note" style="margin-top:18px">Usually responds within a reasonable time.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="w">
+      <h3>Shreenath Pangal</h3>
+      <p>Data Science • Machine Learning • Problem Solving</p>
+      <div class="soc">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shreenathkp16@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail">
+          <svg viewBox="0 0 24 24">
+            <defs>
+              <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#EA4335"/>
+                <stop offset=".35" stop-color="#FBBC05"/>
+                <stop offset=".7" stop-color="#34A853"/>
+                <stop offset="1" stop-color="#4285F4"/>
+              </linearGradient>
+            </defs>
+            <path stroke="url(#gg)" fill="none" stroke-width="2" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
+            <polyline stroke="url(#gg)" fill="none" stroke-width="2" points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+        <a href="https://github.com/Shreekp16" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24">
+            <path fill="#ffffff" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+          </svg>
+        </a>
+        <a href="https://leetcode.com/u/shreenath_Pangal/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
+          <svg viewBox="0 0 24 24">
+            <path fill="#FFA116" stroke="none" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/shreenath-pangal-82b4103a8/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24">
+            <path fill="#0A66C2" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+      </div>
+      <div>© 2026 Shreenath Pangal. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <button id="top" aria-label="Back to top">↑</button>
+
+  <!-- ===================== MODALS ===================== -->
+  <div class="modal" id="resumeModal">
+    <div class="mbox">
+      <button class="mx" data-close aria-label="Close">✕</button>
+      <div class="mt">Resume — Shreenath Pangal</div>
+      <iframe data-src="https://drive.google.com/file/d/1uTU8C3wVTdSMxAcNSl3U5ZU17JcKfjq2/preview" title="Resume — Shreenath Pangal" allow="autoplay" loading="lazy"></iframe>
+      <div class="mbar">
+        <a href="https://drive.google.com/file/d/1uTU8C3wVTdSMxAcNSl3U5ZU17JcKfjq2/view" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>
+        <a href="https://drive.google.com/uc?export=download&amp;id=1uTU8C3wVTdSMxAcNSl3U5ZU17JcKfjq2" target="_blank" rel="noopener noreferrer">Download</a>
+      </div>
     </div>
   </div>
-  <div class="glass panel tilt rv">
-    <div class="who"><div class="ava" id="ava" title="Tap to enlarge">SP<img src="images/11.jpg" alt="Shreenath Pangal" onerror="this.remove()"></div><div><b>Profile snapshot</b><br><small>Aspiring Data Scientist<br>Tap photo to enlarge</small></div></div>
-    <div class="stats">
-      <div class="stat"><b data-n="12">0</b><span>Projects built</span></div>
-      <div class="stat"><b data-n="6">0</b><span>Technologies</span></div>
-      <div class="stat"><b data-n="2">0</b><span>Internships</span></div>
+
+  <div class="modal" id="cert1Modal">
+    <div class="mbox">
+      <button class="mx" data-close aria-label="Close">✕</button>
+      <div class="mt">Web Developer Internship — Innoway Technology</div>
+      <iframe data-src="https://drive.google.com/file/d/1IAcPOEbIISiMEouT4AP_JNi5iW-d3gzk/preview" title="Web Developer Internship — Innoway Technology" allow="autoplay" loading="lazy"></iframe>
+      <div class="mbar">
+        <a href="https://drive.google.com/file/d/1IAcPOEbIISiMEouT4AP_JNi5iW-d3gzk/view" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>
+      </div>
     </div>
-    <div class="info"><div><small>Focus</small>Data Science, Data Analytics & ML</div><div><small>Stack</small>Python • Stats • SQL • PowerBi • ML/AI • GEN Ai & Agentic Ai</div><div><small>Approach</small>Learn → Build → Improve</div></div>
-    <p class="note">I enjoy solving real-world problems and turning ideas into working solutions.</p>
   </div>
-</div></section>
 
-<section id="skills"><div class="w">
-  <div class="head rv"><h2>Technical skills</h2><p>The tools I use for programming, data analysis and machine learning.</p></div>
-  <div class="cards">
-    <div class="glass card ic tilt rv" tabindex="0"><div class="art a1"><svg class="bg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><g id="cd" font-family="monospace" font-size="13"><text x="12" y="24" fill="#9fe6ff">import</text><text x="62" y="24" fill="#fff">pandas as pd</text><text x="12" y="54" fill="#9fe6ff">def</text><text x="42" y="54" fill="#fff">train(df):</text><text x="28" y="84" fill="#fff">model.fit(X, y)</text><text x="12" y="114" fill="#9fe6ff">SELECT</text><text x="62" y="114" fill="#fff">* FROM data</text><text x="12" y="144" fill="#9fe6ff">for</text><text x="38" y="144" fill="#fff">i in range(n):</text><text x="28" y="174" fill="#fff">print(i)</text><text x="12" y="204" fill="#9fe6ff">{ }</text><text x="42" y="204" fill="#fff">&lt;/&gt; 01101</text><text x="12" y="234" fill="#9fe6ff">return</text><text x="62" y="234" fill="#fff">score</text><text x="12" y="264" fill="#fff">// shipped ✔</text></g></defs><g class="sc"><use href="#cd"/><use href="#cd" y="280"/></g></svg><span>💻</span></div><h3>Core development</h3><div class="chips"><span><svg class="lg" aria-hidden="true"><use href="#i-py"/></svg>Python</span><span><svg class="lg" aria-hidden="true"><use href="#i-sql"/></svg>SQL</span><span><svg class="lg" aria-hidden="true"><use href="#i-ds"/></svg>Data Structures</span><span><svg class="lg" aria-hidden="true"><use href="#i-ps"/></svg>Problem Solving</span></div></div>
-    <div class="glass card ic tilt rv" tabindex="0"><div class="art a2"><svg class="bg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M10 60H190M10 120H190M10 180H190M10 240H190" stroke="#fff" stroke-opacity=".3"/><g fill="#fff"><rect class="bar" x="20" y="170" width="22" height="90" style="animation-delay:0s"/><rect class="bar" x="55" y="130" width="22" height="130" style="animation-delay:0.3s"/><rect class="bar" x="90" y="150" width="22" height="110" style="animation-delay:0.6s"/><rect class="bar" x="125" y="90" width="22" height="170" style="animation-delay:0.9s"/><rect class="bar" x="160" y="60" width="22" height="200" style="animation-delay:1.2s"/></g><path class="ln" pathLength="1" d="M31 150L66 100L101 125L136 60L171 30" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><g fill="#fff"><circle class="nd" cx="66" cy="100" r="5"/><circle class="nd" cx="136" cy="60" r="5" style="animation-delay:.8s"/><circle class="nd" cx="171" cy="30" r="5" style="animation-delay:1.6s"/></g></svg><span>📊</span></div><h3>Working with data</h3><div class="chips"><span><svg class="lg" aria-hidden="true"><use href="#i-pd"/></svg>Pandas</span><span><svg class="lg" aria-hidden="true"><use href="#i-np"/></svg>NumPy</span><span><svg class="lg" aria-hidden="true"><use href="#i-mp"/></svg>Matplotlib</span><span><svg class="lg" aria-hidden="true"><use href="#i-sb"/></svg>Seaborn</span><span><svg class="lg" aria-hidden="true"><use href="#i-pbi"/></svg>Power BI</span></div></div>
-    <div class="glass card ic tilt rv" tabindex="0"><div class="art a3"><svg class="bg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M30 60L100 40M30 60L100 110M30 60L100 180M30 60L100 250M30 130L100 40M30 130L100 110M30 130L100 180M30 130L100 250M30 200L100 40M30 200L100 110M30 200L100 180M30 200L100 250M100 40L170 90M100 40L170 170M100 110L170 90M100 110L170 170M100 180L170 90M100 180L170 170M100 250L170 90M100 250L170 170" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" fill="none"/><g fill="#fff"><circle class="nd" cx="30" cy="60" r="7" style="animation-delay:0.0s"/><circle class="nd" cx="30" cy="130" r="7" style="animation-delay:0.25s"/><circle class="nd" cx="30" cy="200" r="7" style="animation-delay:0.5s"/><circle class="nd" cx="100" cy="40" r="7" style="animation-delay:0.75s"/><circle class="nd" cx="100" cy="110" r="7" style="animation-delay:1.0s"/><circle class="nd" cx="100" cy="180" r="7" style="animation-delay:1.25s"/><circle class="nd" cx="100" cy="250" r="7" style="animation-delay:1.5s"/><circle class="nd" cx="170" cy="90" r="7" style="animation-delay:1.75s"/><circle class="nd" cx="170" cy="170" r="7" style="animation-delay:2.0s"/></g><circle r="3.5" fill="#fff"><animateMotion dur="2.2s" repeatCount="indefinite" path="M30 60L100 110L170 90"/></circle><circle r="3.5" fill="#fff"><animateMotion dur="2.8s" repeatCount="indefinite" path="M30 200L100 40L170 170"/></circle><circle r="3.5" fill="#fff"><animateMotion dur="3.4s" repeatCount="indefinite" path="M30 130L100 250L170 90"/></circle></svg><span>🤖</span></div><h3>Machine learning</h3><div class="chips"><span><svg class="lg" aria-hidden="true"><use href="#i-sk"/></svg>Scikit-learn</span><span><svg class="lg" aria-hidden="true"><use href="#i-sup"/></svg>Supervised</span><span><svg class="lg" aria-hidden="true"><use href="#i-uns"/></svg>Unsupervised</span><span><svg class="lg" aria-hidden="true"><use href="#i-fe"/></svg>Feature Engineering</span></div></div>
-    <div class="glass card ic tilt rv" tabindex="0"><div class="art a4"><svg class="bg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="3"><path d="M60 20V285"/><path d="M60 90C100 90 100 120 140 130V200C100 210 100 230 60 240"/><path d="M140 150H190" stroke-dasharray="5 5" stroke-width="2"/></g><g fill="#fff"><circle class="cm" cx="60" cy="40" r="8" style="animation-delay:0.0s"/><circle class="cm" cx="60" cy="90" r="8" style="animation-delay:0.4s"/><circle class="cm" cx="60" cy="150" r="8" style="animation-delay:0.8s"/><circle class="cm" cx="60" cy="240" r="8" style="animation-delay:1.2000000000000002s"/><circle class="cm" cx="60" cy="272" r="8" style="animation-delay:1.6s"/><circle class="cm" cx="140" cy="130" r="8" style="animation-delay:2.0s"/><circle class="cm" cx="140" cy="170" r="8" style="animation-delay:2.4000000000000004s"/><circle class="cm" cx="140" cy="200" r="8" style="animation-delay:2.8000000000000003s"/></g><circle r="5" fill="#fff"><animateMotion dur="4s" repeatCount="indefinite" path="M60 20V285"/></circle><circle r="5" fill="#fff"><animateMotion dur="3s" repeatCount="indefinite" path="M60 90C100 90 100 120 140 130V200C100 210 100 230 60 240"/></circle></svg><span>🚀</span></div><h3>Workflow</h3><div class="chips"><span><svg class="lg" aria-hidden="true"><use href="#i-git"/></svg>Git</span><span><svg class="lg" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</span><span><svg class="lg" aria-hidden="true"><use href="#i-nl"/></svg>Netlify</span><span><svg class="lg" aria-hidden="true"><use href="#i-vs"/></svg>VS Code</span></div></div>
+  <div class="modal" id="cert2Modal">
+    <div class="mbox">
+      <button class="mx" data-close aria-label="Close">✕</button>
+      <div class="mt">Deloitte Australia Data Analytics Simulation (Forage)</div>
+      <iframe data-src="https://drive.google.com/file/d/1BZrp49Pu5clg5o1xuEhcnnx3zwlW9FtP/preview" title="Deloitte Australia Data Analytics Simulation (Forage)" allow="autoplay" loading="lazy"></iframe>
+      <div class="mbar">
+        <a href="https://drive.google.com/file/d/1BZrp49Pu5clg5o1xuEhcnnx3zwlW9FtP/view" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>
+      </div>
+    </div>
   </div>
-  <p class="hint">Swipe • tap a card to see skills →</p>
-</div></section>
 
-<section id="projects"><div class="w">
-  <div class="head rv"><span class="lab">Projects</span><h2>Selected Work</h2><p>A few projects that reflect my practical learning in data science, machine learning, and problem-solving.</p></div>
-  <div class="proj rv"><div><span class="num">01</span><span class="cat"><i class="dot"></i>Machine Learning</span><h3>Diet Recommendation System</h3><p>Developed an ML-powered personalized diet recommendation system that analyzes user information and generates suitable diet recommendations through an interactive application.</p><div class="feat"><div><b>📊</b>Analyzed user &amp; nutrition data</div><div><b>🧠</b>Built ML recommendation model</div><div><b>🖥️</b>Interactive Streamlit app</div></div><div class="chips" style="margin-bottom:22px"><span><svg class="lg" aria-hidden="true"><use href="#i-py"/></svg>Python</span><span><svg class="lg" aria-hidden="true"><use href="#i-pd"/></svg>Pandas</span><span><svg class="lg" aria-hidden="true"><use href="#i-np"/></svg>NumPy</span><span><svg class="lg" aria-hidden="true"><use href="#i-sk"/></svg>Scikit-learn</span><span><svg class="lg" aria-hidden="true"><use href="#i-st"/></svg>Streamlit</span></div><div class="cta"><a class="btn" href="https://diet-recommendation-system-qvrbhfmbtkcv9jklcxwfku.streamlit.app" target="_blank" rel="noopener noreferrer">View Project</a><a class="btn ghost" href="https://github.com/Shreekp16/Diet-Recommendation-System" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="vis"><div class="pvw"><span class="live">● Live demo</span><div class="win tilt"><div class="wb"><i></i><i></i><i></i><span>diet-recommender.streamlit.app</span></div><div class="shot"><svg viewBox="0 0 320 210" aria-hidden="true"><text x="16" y="26" fill="#9fb3c8" font-size="11">Your daily plan</text><text x="16" y="50" fill="#fff" font-size="20" font-weight="700">2,150 kcal</text><rect x="196" y="12" width="108" height="22" rx="11" fill="rgba(34,197,94,.18)" stroke="#22c55e" stroke-opacity=".6"/><text x="250" y="27" fill="#22c55e" font-size="10" font-weight="600" text-anchor="middle">High protein</text><g transform="translate(78 140) rotate(-90)"><circle r="40" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="13"/><circle class="seg" r="40" fill="none" stroke="#4cc9f0" stroke-width="13" pathLength="100" stroke-dasharray="40 60"/><circle class="seg" r="40" fill="none" stroke="#22c55e" stroke-width="13" pathLength="100" stroke-dasharray="33 67" stroke-dashoffset="-40" style="animation-delay:.25s"/><circle class="seg" r="40" fill="none" stroke="#F7931E" stroke-width="13" pathLength="100" stroke-dasharray="25 75" stroke-dashoffset="-73" style="animation-delay:.5s"/></g><text x="78" y="144" fill="#fff" font-size="11" font-weight="600" text-anchor="middle">Macros</text><g font-size="10" fill="#9fb3c8"><text x="160" y="92">Protein 40%</text><text x="160" y="132">Carbs 33%</text><text x="160" y="172">Fat 25%</text></g><g><rect x="160" y="98" width="144" height="8" rx="4" fill="rgba(255,255,255,.08)"/><rect class="b2" x="160" y="98" width="144" height="8" rx="4" fill="#4cc9f0" style="--w:.8"/><rect x="160" y="138" width="144" height="8" rx="4" fill="rgba(255,255,255,.08)"/><rect class="b2" x="160" y="138" width="144" height="8" rx="4" fill="#22c55e" style="--w:.66;animation-delay:.2s"/><rect x="160" y="178" width="144" height="8" rx="4" fill="rgba(255,255,255,.08)"/><rect class="b2" x="160" y="178" width="144" height="8" rx="4" fill="#F7931E" style="--w:.5;animation-delay:.4s"/></g></svg><img src="images/diet-recommendation-system.png" alt="Diet Recommendation System Project" loading="lazy" onerror="this.parentNode.classList.add('nf');this.remove()"></div></div></div></div></div>
-  <div class="proj rev rv"><div><span class="num">02</span><span class="cat"><i class="dot"></i>Machine Learning</span><h3>Stock Price Analysis</h3><p>Built a data analysis and machine learning workflow to study historical stock prices, identify trends, and support better investment decision-making.</p><div class="feat"><div><b>📉</b>Identified market trends</div><div><b>📈</b>Visualized price patterns</div><div><b>🔮</b>Predictive price insights</div></div><div class="chips" style="margin-bottom:22px"><span><svg class="lg" aria-hidden="true"><use href="#i-py"/></svg>Python</span><span><svg class="lg" aria-hidden="true"><use href="#i-pd"/></svg>Pandas</span><span><svg class="lg" aria-hidden="true"><use href="#i-mp"/></svg>Matplotlib</span><span><svg class="lg" aria-hidden="true"><use href="#i-sk"/></svg>Scikit-learn</span></div><div class="cta"><a class="btn" href="#" target="_blank" rel="noopener noreferrer">View Project</a><a class="btn ghost" href="https://github.com/Shreekp16/Stock-Price-Analysis" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="vis"><div class="pvw"><span class="live">◆ Analysis</span><div class="win tilt"><div class="wb"><i></i><i></i><i></i><span>stock-analysis.ipynb</span></div><div class="shot"><svg viewBox="0 0 320 210" aria-hidden="true"><text x="16" y="26" fill="#9fb3c8" font-size="11">Price trend · 6M</text><text x="16" y="50" fill="#fff" font-size="20" font-weight="700">Stock Analysis</text><rect x="236" y="12" width="68" height="22" rx="11" fill="rgba(34,197,94,.18)" stroke="#22c55e" stroke-opacity=".6"/><text x="270" y="27" fill="#22c55e" font-size="10" font-weight="600" text-anchor="middle">▲ +4.2%</text><path d="M16 80H304M16 120H304M16 160H304M16 196H304" stroke="rgba(255,255,255,.07)"/><g class="cn" style="animation-delay:0.0s"><line x1="34" x2="34" y1="142" y2="178" stroke="#ef4444" stroke-width="1.5"/><rect x="28" y="150" width="12" height="22" rx="2" fill="#ef4444"/></g><g class="cn" style="animation-delay:0.12s"><line x1="60" x2="60" y1="132" y2="172" stroke="#22c55e" stroke-width="1.5"/><rect x="54" y="140" width="12" height="28" rx="2" fill="#22c55e"/></g><g class="cn" style="animation-delay:0.24s"><line x1="86" x2="86" y1="118" y2="156" stroke="#22c55e" stroke-width="1.5"/><rect x="80" y="126" width="12" height="24" rx="2" fill="#22c55e"/></g><g class="cn" style="animation-delay:0.36s"><line x1="112" x2="112" y1="124" y2="164" stroke="#ef4444" stroke-width="1.5"/><rect x="106" y="132" width="12" height="26" rx="2" fill="#ef4444"/></g><g class="cn" style="animation-delay:0.48s"><line x1="138" x2="138" y1="104" y2="146" stroke="#22c55e" stroke-width="1.5"/><rect x="132" y="112" width="12" height="28" rx="2" fill="#22c55e"/></g><g class="cn" style="animation-delay:0.6s"><line x1="164" x2="164" y1="92" y2="132" stroke="#22c55e" stroke-width="1.5"/><rect x="158" y="100" width="12" height="26" rx="2" fill="#22c55e"/></g><g class="cn" style="animation-delay:0.72s"><line x1="190" x2="190" y1="100" y2="138" stroke="#ef4444" stroke-width="1.5"/><rect x="184" y="108" width="12" height="24" rx="2" fill="#ef4444"/></g><g class="cn" style="animation-delay:0.84s"><line x1="216" x2="216" y1="78" y2="120" stroke="#22c55e" stroke-width="1.5"/><rect x="210" y="86" width="12" height="28" rx="2" fill="#22c55e"/></g><g class="cn" style="animation-delay:0.96s"><line x1="242" x2="242" y1="66" y2="104" stroke="#22c55e" stroke-width="1.5"/><rect x="236" y="74" width="12" height="24" rx="2" fill="#22c55e"/></g><g class="cn" style="animation-delay:1.08s"><line x1="268" x2="268" y1="54" y2="96" stroke="#22c55e" stroke-width="1.5"/><rect x="262" y="62" width="12" height="26" rx="2" fill="#22c55e"/></g><path class="ln" pathLength="1" d="M34 160L60 150L86 138L112 140L138 124L164 112L190 112L216 98L242 84L268 72" fill="none" stroke="#4cc9f0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle class="nd" cx="268" cy="72" r="5" fill="#4cc9f0"/></svg><img src="images/analyzing-stock-market-data.jpg" alt="Stock Market Analysis Project" loading="lazy" onerror="this.parentNode.classList.add('nf');this.remove()"></div></div></div></div></div>
-  <div class="proj rv"><div><span class="num">03</span><span class="cat"><i class="dot"></i>AI &amp; Data Analytics</span><h3>AI Data Analyst</h3><p>Developed an AI-powered data analysis application that allows users to upload datasets, explore data, generate meaningful insights, and perform predictions through an interactive interface.</p><div class="feat"><div><b>💡</b>AI-powered insights</div><div><b>🎯</b>Predictions for decisions</div><div><b>📥</b>Downloadable reports</div></div><div class="chips" style="margin-bottom:22px"><span><svg class="lg" aria-hidden="true"><use href="#i-py"/></svg>Python</span><span><svg class="lg" aria-hidden="true"><use href="#i-pd"/></svg>Pandas</span><span><svg class="lg" aria-hidden="true"><use href="#i-np"/></svg>NumPy</span><span><svg class="lg" aria-hidden="true"><use href="#i-sk"/></svg>Scikit-learn</span><span><svg class="lg" aria-hidden="true"><use href="#i-st"/></svg>Streamlit</span><span><svg class="lg" aria-hidden="true"><use href="#i-ai"/></svg>Gemini AI</span></div><div class="cta"><a class="btn" href="https://ai-data-analyst-shreekp.streamlit.app" target="_blank" rel="noopener noreferrer">Live Demo</a><a class="btn ghost" href="https://github.com/Shreekp16/AI-Data-Analyst" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="vis"><div class="pvw"><span class="live">✦ AI Powered</span><div class="win tilt"><div class="wb"><i></i><i></i><i></i><span>ai-data-analyst-shreekp.streamlit.app</span></div><div class="shot"><svg viewBox="0 0 320 210" aria-hidden="true"><text x="16" y="26" fill="#9fb3c8" font-size="11">AI Powered Analytics</text><text x="16" y="50" fill="#fff" font-size="20" font-weight="700">Upload → Insights</text><path class="ln" pathLength="1" d="M46 122H274" stroke="#4cc9f0" stroke-width="2" stroke-dasharray="1" fill="none"/><rect x="16" y="92" width="60" height="60" rx="16" fill="rgba(76,201,240,.12)" stroke="rgba(76,201,240,.4)"/><text x="46" y="130" font-size="24" text-anchor="middle">📁</text><text x="46" y="174" fill="#9fb3c8" font-size="10" text-anchor="middle">Upload</text><rect x="92" y="92" width="60" height="60" rx="16" fill="rgba(76,201,240,.12)" stroke="rgba(76,201,240,.4)"/><text x="122" y="130" font-size="24" text-anchor="middle">🔍</text><text x="122" y="174" fill="#9fb3c8" font-size="10" text-anchor="middle">Explore</text><rect x="168" y="92" width="60" height="60" rx="16" fill="rgba(76,201,240,.12)" stroke="rgba(76,201,240,.4)"/><text x="198" y="130" font-size="24" text-anchor="middle">🔮</text><text x="198" y="174" fill="#9fb3c8" font-size="10" text-anchor="middle">Predict</text><rect x="244" y="92" width="60" height="60" rx="16" fill="rgba(76,201,240,.12)" stroke="rgba(76,201,240,.4)"/><text x="274" y="130" font-size="24" text-anchor="middle">📄</text><text x="274" y="174" fill="#9fb3c8" font-size="10" text-anchor="middle">Report</text></svg><img src="images/AI-Data-Analyst.png" alt="AI Data Analyst Project Dashboard" loading="lazy" onerror="this.parentNode.classList.add('nf');this.remove()"></div></div></div></div></div>
-</div></section>
+  <div class="modal" id="cert3Modal">
+    <div class="mbox">
+      <button class="mx" data-close aria-label="Close">✕</button>
+      <div class="mt">Full Stack Data Science With AI&amp;ML — NareshIT</div>
+      <iframe data-src="https://drive.google.com/file/d/1Jqq16kMeIHs6E67BHFDcc_xZe6p7BE6U/preview" title="Full Stack Data Science With AI&amp;ML — NareshIT" allow="autoplay" loading="lazy"></iframe>
+      <div class="mbar">
+        <a href="https://drive.google.com/file/d/1Jqq16kMeIHs6E67BHFDcc_xZe6p7BE6U/view" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>
+      </div>
+    </div>
+  </div>
 
-<section id="certifications"><div class="w"><div class="head rv"><span class="lab">Certifications</span><h2>Learning &amp; Credentials</h2><p>Certifications and internships reflecting my practical learning.</p></div><div class="certs"><div class="glass ct rv"><div class="ct-l"><div class="ct-i">💼</div><div><div class="ct-n">Web Developer Internship <span style="color:var(--a)">•</span> on-site</div><div class="ct-o">Innoway Technology</div></div></div><div class="ct-r"><span class="ct-y">2025</span><a class="btn ghost" href="#" data-open="cert1Modal">Verify</a></div></div><div class="glass ct rv"><div class="ct-l"><div class="ct-i">📊</div><div><div class="ct-n">Data Analytics Internship</div><div class="ct-o">Deloitte</div></div></div><div class="ct-r"><span class="ct-y">2025</span><a class="btn ghost" href="#" data-open="cert2Modal">Verify</a></div></div><div class="glass ct rv"><div class="ct-l"><div class="ct-i">🎓</div><div><div class="ct-n">Full Stack Data Science With AI&amp;ML</div><div class="ct-o">NareshIT</div></div></div><div class="ct-r"><span class="ct-y">2026</span><a class="btn ghost" href="#" data-open="cert3Modal">Verify</a></div></div></div></div></section>
+  <!-- ===================== PHOTO LIGHTBOX ===================== -->
+  <div id="lb">
+    <img src="images/11.jpg" alt="Shreenath Pangal" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+    <div class="lbf">SP</div>
+  </div>
 
-<section id="contact"><div class="w"><div class="cw">
-<div class="rv"><span class="lab">Contact</span><h2 class="ch">Let’s Build Something Meaningful</h2><p class="cp">I’m open to opportunities, collaborations, and conversations around data science, machine learning, and practical problem-solving. Feel free to connect with me.</p><div class="cinfo"><a href="tel:+919970328355"><svg><use href="#i-ph"/></svg><span><strong>Phone:</strong> +91 99703 28355</span></a><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shreenathkp16@gmail.com" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ml"/></svg><span><strong>Email:</strong> shreenathkp16@gmail.com</span></a><a href="https://github.com/Shreekp16" target="_blank" rel="noopener noreferrer"><svg><use href="#i-gh"/></svg><span><strong>GitHub:</strong> github.com/Shreekp16</span></a><a href="https://leetcode.com/u/shreenath_Pangal/" target="_blank" rel="noopener noreferrer"><svg><use href="#i-lc"/></svg><span><strong>LeetCode:</strong> leetcode.com/shreenath_Pangal</span></a><a href="https://www.linkedin.com/in/shreenath-pangal-82b4103a8/" target="_blank" rel="noopener noreferrer"><svg><use href="#i-li"/></svg><span><strong>LinkedIn:</strong> linkedin.com/in/shreenath-pangal</span></a></div></div>
-<div class="glass cpanel rv"><div class="status"><i class="dot"></i>Available for opportunities</div><h3>Quick Reach</h3><p class="cp" style="margin:10px 0 24px">The best way to reach me is by email or LinkedIn. I’m interested in internships, entry-level roles, and project collaborations.</p><div class="cta"><a class="btn glow" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shreenathkp16@gmail.com" target="_blank" rel="noopener noreferrer">Send Email</a><a class="btn ghost" href="https://www.linkedin.com/in/shreenath-pangal-82b4103a8/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div><p class="note" style="margin-top:18px">Usually responds within a reasonable time.</p></div>
-</div></div></section>
-
-  
-<footer><div class="w"><h3>Shreenath Pangal</h3><p>Data Science • Machine Learning • Problem Solving</p>
-<div class="soc"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shreenathkp16@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail"><svg viewBox="0 0 24 24"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EA4335"/><stop offset=".35" stop-color="#FBBC05"/><stop offset=".7" stop-color="#34A853"/><stop offset="1" stop-color="#4285F4"/></linearGradient></defs><path stroke="url(#gg)" fill="none" stroke-width="2" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline stroke="url(#gg)" fill="none" stroke-width="2" points="22,6 12,13 2,6"/></svg></a><a href="https://github.com/Shreekp16" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path fill="#ffffff" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://leetcode.com/u/shreenath_Pangal/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><svg viewBox="0 0 24 24"><path fill="#FFA116" stroke="none" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg></a><a href="https://www.linkedin.com/in/shreenath-pangal-82b4103a8/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path fill="#0A66C2" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></div>
-<div>© 2026 Shreenath Pangal. All rights reserved.</div></div></footer>
-<button id="top" aria-label="Back to top">↑</button>
-<div class="modal" id="resumeModal"><div class="mbox"><button class="mx" data-close aria-label="Close">✕</button><div class="mt">Resume — Shreenath Pangal</div><iframe data-src="https://drive.google.com/file/d/1uTU8C3wVTdSMxAcNSl3U5ZU17JcKfjq2/preview" title="Resume — Shreenath Pangal" allow="autoplay" loading="lazy"></iframe><div class="mbar"><a href="https://drive.google.com/file/d/1uTU8C3wVTdSMxAcNSl3U5ZU17JcKfjq2/view" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a><a href="https://drive.google.com/uc?export=download&amp;id=1uTU8C3wVTdSMxAcNSl3U5ZU17JcKfjq2" target="_blank" rel="noopener noreferrer">Download</a></div></div></div><div class="modal" id="cert1Modal"><div class="mbox"><button class="mx" data-close aria-label="Close">✕</button><div class="mt">Web Developer Internship — Innoway Technology</div><iframe data-src="https://drive.google.com/file/d/1IAcPOEbIISiMEouT4AP_JNi5iW-d3gzk/preview" title="Web Developer Internship — Innoway Technology" allow="autoplay" loading="lazy"></iframe><div class="mbar"><a href="https://drive.google.com/file/d/1IAcPOEbIISiMEouT4AP_JNi5iW-d3gzk/view" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div></div></div><div class="modal" id="cert2Modal"><div class="mbox"><button class="mx" data-close aria-label="Close">✕</button><div class="mt">Deloitte Australia Data Analytics Simulation (Forage)</div><iframe data-src="https://drive.google.com/file/d/1BZrp49Pu5clg5o1xuEhcnnx3zwlW9FtP/preview" title="Deloitte Australia Data Analytics Simulation (Forage)" allow="autoplay" loading="lazy"></iframe><div class="mbar"><a href="https://drive.google.com/file/d/1BZrp49Pu5clg5o1xuEhcnnx3zwlW9FtP/view" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div></div></div><div class="modal" id="cert3Modal"><div class="mbox"><button class="mx" data-close aria-label="Close">✕</button><div class="mt">Full Stack Data Science With AI&amp;ML — NareshIT</div><iframe data-src="https://drive.google.com/file/d/1Jqq16kMeIHs6E67BHFDcc_xZe6p7BE6U/preview" title="Full Stack Data Science With AI&amp;ML — NareshIT" allow="autoplay" loading="lazy"></iframe><div class="mbar"><a href="https://drive.google.com/file/d/1Jqq16kMeIHs6E67BHFDcc_xZe6p7BE6U/view" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div></div></div>
-<div id="lb"><img src="images/11.jpg" alt="Shreenath Pangal" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="lbf">SP</div></div>
-
-<script src="script.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
+
 </html>
